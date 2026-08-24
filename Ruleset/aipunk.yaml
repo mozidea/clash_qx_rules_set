@@ -13,3 +13,7 @@ payload:
   - DOMAIN-SUFFIX,devv.ai
   - DOMAIN-SUFFIX,krea.ai
   - DOMAIN-SUFFIX,x.ai
+  - DOMAIN-SUFFIX,chatgpt.com
+  - DOMAIN-SUFFIX,grok.com
+  - DOMAIN-SUFFIX,gemini.google.com
+  - DOMAIN-SUFFIX,notebook.google.com
