@@ -17,3 +17,4 @@ payload:
   - DOMAIN-SUFFIX,grok.com
   - DOMAIN-SUFFIX,gemini.google.com
   - DOMAIN-SUFFIX,notebook.google.com
+  - DOMAIN-SUFFIX,tabbit.ai
